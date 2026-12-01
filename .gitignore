@@ -1,0 +1,10 @@
+build/
+*.elf
+*.bin
+*.hex
+*.obj
+*.o
+*.map
+*.su
+.vscode/
+.metadata/
